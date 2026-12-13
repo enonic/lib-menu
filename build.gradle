@@ -5,6 +5,10 @@ plugins {
 	id 'com.enonic.xp.base'
 }
 
+xp {
+	scriptEngines = ['Nashorn', 'GraalJS']
+}
+
 dependencies {
 	implementation xplibs.content
 	implementation xplibs.portal
@@ -17,7 +21,7 @@ dependencies {
 repositories {
 	mavenLocal()
 	mavenCentral()
-	xp.enonicRepo()
+	xp.enonicRepo('dev')
 }
 
 test {
