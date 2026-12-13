@@ -19,7 +19,7 @@ jobs:
           repoPassword: ${{ secrets.ARTIFACTORY_PASSWORD }}
           npmPublish: true
           releaseBranch: |
-            master
+            5.x
             4.x
 
   release:
